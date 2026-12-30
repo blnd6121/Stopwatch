@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="myH1">Stopwatch</h1>
+
+    <div id="container">
+        <div id="display">
+            00:00:00:00
+        </div>
+        <div id="control">
+            <button id="startBtn" class="btn btn-success p-10" onclick="start()">Start</button>
+            <button id="stopBtn" class="btn btn-primary p-10" onclick="stop()" hidden>Stop</button>
+            <button id="resetBtn" class="btn btn-danger p-10" onclick="reset()">Reset</button>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
